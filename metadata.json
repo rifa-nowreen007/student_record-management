@@ -1,0 +1,6 @@
+{
+  "name": "Student Record Management System",
+  "description": "A premium SaaS-style full-stack Academic & Student Record Management System with interactive dashboards, role-based controls, automated grading/GPA analytics, and secure Spring Boot download integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
